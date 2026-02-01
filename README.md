@@ -1,9 +1,9 @@
 # Eleve Prints 🎨
 
-**Premium print-on-demand e-commerce store built on Fourthwall**
+**Premium print-on-demand e-commerce store built on Shopify**
 
 [![Live Store](https://img.shields.io/badge/Live-Store-success?style=for-the-badge)](https://eleveprints.com/)
-[![Platform](https://img.shields.io/badge/Platform-Fourthwall-blue?style=for-the-badge)](https://fourthwall.com)
+[![Platform](https://img.shields.io/badge/Platform-Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)](https://shopify.com)
 [![E-commerce](https://img.shields.io/badge/Type-Print%20on%20Demand-orange?style=for-the-badge)](https://eleveprints.com/)
 
 ---
@@ -16,7 +16,7 @@
 
 ## 📋 About The Project
 
-Eleve Prints is a premium print-on-demand e-commerce store offering high-quality custom prints and merchandise. Built on the Fourthwall platform, this store showcases modern e-commerce design, product curation, and customer experience optimization.
+Eleve Prints is a premium print-on-demand e-commerce store offering high-quality custom prints and merchandise. Built on the Shopify platform, this store showcases modern e-commerce design, product curation, and customer experience optimization.
 
 ### ✨ Key Features
 
@@ -33,7 +33,7 @@ Eleve Prints is a premium print-on-demand e-commerce store offering high-quality
 ## 🛠️ Built With
 
 ### Platform & Technologies
-- **Fourthwall** - E-commerce platform
+- **Shopify** - E-commerce platform
 - **Print-on-Demand** - Automated product fulfillment
 - **Custom Branding** - Tailored store design
 - **Payment Integration** - Secure checkout system
@@ -95,7 +95,7 @@ Eleve Prints is a premium print-on-demand e-commerce store offering high-quality
 - ✅ Brand storytelling
 
 ### Platform Expertise
-- ✅ Fourthwall platform mastery
+- ✅ Shopify platform mastery
 - ✅ Print-on-demand integration
 - ✅ E-commerce best practices
 - ✅ No-code platform utilization
@@ -127,7 +127,7 @@ This project demonstrates:
 - 🚀 Store launch and testing
 
 ### Technologies Used:
-- **Platform:** Fourthwall
+- **Platform:** Shopify
 - **Business Model:** Print-on-demand
 - **Payment Processing:** Integrated payment gateway
 - **Fulfillment:** Automated POD fulfillment
@@ -163,7 +163,7 @@ This project demonstrates:
 
 **No-Code E-commerce Project**
 
-This is a showcase repository for a live e-commerce store built using the Fourthwall platform. While there is no source code to share (as it's a no-code platform), this repository documents the project scope, skills demonstrated, and business strategy.
+This is a showcase repository for a live e-commerce store built using the Shopify platform. While there is no source code to share (as it's a no-code platform), this repository documents the project scope, skills demonstrated, and business strategy.
 
 ---
 
